@@ -3,3 +3,5 @@ pandas==2.2.2
 numpy==1.26.4
 plotly==5.24.0
 scikit-learn==1.5.1
+kaleido==0.2.1
+tenacity>=6.2.0
